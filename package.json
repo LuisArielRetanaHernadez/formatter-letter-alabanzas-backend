@@ -1,20 +1,21 @@
 {
-  "name": "formateador-alabanzas-ia",
+  "name": "formateador-ia-backend",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "workspaces": [
-    "formateador-ia-backend",
-    "formateado-ia-frontend"
-  ],
   "scripts": {
-    "dev:backend": "npm run dev -w formateador-ia-backend",
-    "prod:backend": "npm run start -w formateador-ia-backend",
-    "dev:frontend": "npm run dev -w formateado-ia-frontend",
-    "prod:frontend": "npm run build -w formateado-ia-frontend"
+    "start": "index.js",
+    "dev": "nodemon index.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs"
+  "type": "module",
+  "dependencies": {
+    "@google/genai": "^3.8.0",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
 }
